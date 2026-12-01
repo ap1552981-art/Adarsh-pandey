@@ -40,8 +40,8 @@ Git & GitHub
 🤝 Looking forward to contributing to open source.
 🤝 Connect With Me
 <p>
-<a href="https://github.com/Adarshpandey">{=html} <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />{=html} </a>{=html} <a href="https://www.linkedin.com/in/adarsh-pandey-a26531384?utm_source=share_via&utm_content=profile&utm_medium=member_android">{=html} <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
+<a href="https://github.com/Adarshpandey"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/adarsh-pandey-a26531384?utm_source=share_via&utm_content=profile&utm_medium=member_android"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
 </p>
 <p align="center">
-<b>✨ "Code. Learn. Build. Repeat." ✨</b>{=html} <br/> Thanks for visiting my profile! 😊
+<b>✨ "Code. Learn. Build. Repeat." ✨</b> <br/> Thanks for visiting my profile! 😊
 </p>
