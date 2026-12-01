@@ -46,13 +46,13 @@ Tools & Technologies
 
 📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Adarsh pandey&show_icons=true&theme=tokyonight)
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Adarshpandey&show_icons=true&theme=tokyonight)
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username= Adarsh pandey&layout=compact&theme=tokyonight)
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshpandey&layout=compact&theme=tokyonight)
 
 🤝 Connect With Me
 
-- GitHub: https://github.com/Adarsh pandey
+- GitHub: https://github.com/Adarshpandey
 - LinkedIn: https://www.linkedin.com/in/adarsh-pandey-a26531384?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
