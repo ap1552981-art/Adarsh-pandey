@@ -56,5 +56,16 @@ Tools & Technologies
 - LinkedIn: https://www.linkedin.com/in/adarsh-pandey-a26531384?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
+![GitHub Streak](https://streak-stats.demolab.com?user=Adarshpandey&theme=tokyonight)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adarshpandey&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adarshpandey&show_icons=true&theme=tokyonight)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
 ⭐ Learning, building and growing one commit at a time.# Adarsh-pandey
